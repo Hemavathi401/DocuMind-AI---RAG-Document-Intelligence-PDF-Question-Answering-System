@@ -17,7 +17,7 @@ The project was built as part of hands-on learning and AI/ML job preparation to 
 
 ---
 
-# 🚀 Features
+## 🚀 Features
 
 - PDF document ingestion
 - Semantic text chunking
@@ -31,9 +31,9 @@ The project was built as part of hands-on learning and AI/ML job preparation to 
 
 ---
 
-# 🛠 Tech Stack
+## 🛠 Tech Stack
 
-## Core Technologies
+### Core Technologies
 - Python
 - Streamlit
 - LangChain
@@ -41,7 +41,7 @@ The project was built as part of hands-on learning and AI/ML job preparation to 
 - Groq API
 - HuggingFace Embeddings
 
-## AI / NLP Components
+### AI / NLP Components
 - Sentence Transformers
 - Semantic Retrieval
 - Vector Similarity Search
@@ -49,7 +49,7 @@ The project was built as part of hands-on learning and AI/ML job preparation to 
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```bash
 DocuMind-AI/
@@ -101,40 +101,34 @@ Final AI Response
 
 ## ⚙️ Installation & Setup
 
-1️⃣ Clone Repository
-git clone https://github.com/your-username/DocuMind-AI.git
+- 1️⃣ Clone Repository
+     git clone https://github.com/your-username/DocuMind-AI.git
 
-cd DocuMind-AI
-2️⃣ Create Virtual Environment
-Windows
-python -m venv .venv
+     cd DocuMind-AI
+- 2️⃣ Create Virtual Environment
+      Windows
+      python -m venv .venv
 
-Activate environment:
+      Activate environment:
 
-.venv\Scripts\activate
-3️⃣ Install Dependencies
-pip install -r requirements.txt
-🔑 Environment Variables
+      .venv\Scripts\activate
+- 3️⃣ Install Dependencies
+      pip install -r requirements.txt
+- 🔑 Environment Variables
 
-Create a .env file in the project root.
+      Create a .env file in the project root.
 
-GROQ_API_KEY=your_groq_api_key
+      GROQ_API_KEY=your_groq_api_key
 
-### 📄 Add PDF Documents
+###  Add PDF Documents
 
-Place your PDF documents inside:
+Place your PDF documents inside: data/
 
-data/
+Example: data/RAG_Guide.pdf
 
-Example:
+###  Generate Vector Database
 
-data/RAG_Guide.pdf
-
-### 🧩 Generate Vector Database
-
-Run ingestion pipeline:
-
-python ingest.py
+Run ingestion pipeline: python ingest.py
 
 This process:
 
@@ -196,7 +190,7 @@ Current version supports:
 
 This project is intentionally kept simple and focused on learning core RAG fundamentals instead of overengineering features.
 
-🚀 Future Improvements
+## 🚀 Future Improvements
 
 Planned upgrades:
 
